@@ -1,0 +1,132 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hullo Holdings — Apex Portal</title>
+    <style>
+        :root {
+            --bg-primary: #0A0D12;
+            --bg-secondary: #161B22;
+            --text-primary: #E6EDF3;
+            --text-secondary: #8B9495;
+            --accent-primary: #6E56CF;
+            --accent-secondary: #2F81F7;
+            --border-color: #30363D;
+        }
+
+        body {
+            font-family: -apple-system, Blink-MacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-content: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            color: var(--accent-primary);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            text-transform: uppercase;
+        }
+
+        .btn {
+            background: var(--accent-primary);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.5rem;
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            color: white;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hullo Holdings — Apex Portal</h1>
+    <span>Secure & Confidential</span>
+</header>
+
+<div class="container">
+    <div class="grid">
+        <div class="card">
+            <h2>Investor Subscription</h2>
+            <form id="investorForm" action="mailto:admin@ilovejinka.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" name="Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="Email" required>
+                </div>
+                <div class="form-group">
+                    <label>Investment Interest</label>
+                    <textarea name="Interest" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn">Request Access</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Data Room Gateway</h2>
+            <p>Access is restricted. Please complete the subscription form to initiate verification and data room provisioning.</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
